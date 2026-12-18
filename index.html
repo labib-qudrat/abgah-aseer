@@ -1,0 +1,1025 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>OUR 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Playfair+Display:wght@600;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F2EAE4;--beige:#D9C4B8;--rose:#A77F78;--burg:#704D4D;--brown:#3D3734;--paper:#fbf7f3}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--cream);color:var(--brown);font:400 16px/1.8 Tajawal,sans-serif;min-height:100dvh;
+ padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom));overflow-x:hidden;
+ background-image:radial-gradient(rgba(167,127,120,.07) 1px,transparent 1px);background-size:18px 18px}
+h1,h2,h3{font-family:Alexandria,sans-serif;color:var(--burg);margin:0 0 .5rem;line-height:1.4}
+h1{font-size:1.9rem}h2{font-size:1.2rem}
+small,.en{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--rose)}
+h1 small{display:block;font-size:1.1rem;font-weight:500}
+a{color:var(--burg)}
+main#view,.narrow{max-width:760px;margin:0 auto;padding:1.2rem 1.1rem}
+.top{display:flex;justify-content:space-between;align-items:center;padding:.9rem 1.1rem;border-bottom:1px solid var(--beige);max-width:760px;margin:0 auto}
+.logo{text-decoration:none;line-height:1.2}
+.logo b{display:block;font:800 1.35rem "Playfair Display",serif;letter-spacing:.06em;color:var(--burg)}
+.logo small{font-size:.95rem}
+.who{font-size:.9rem;color:var(--rose)}
+.card{background:var(--paper);border:1px solid var(--beige);border-radius:14px;padding:1.1rem;margin:0 0 1.1rem;box-shadow:0 6px 18px rgba(61,55,52,.06)}
+input,textarea,select{width:100%;font:inherit;color:var(--brown);background:#fff;border:1px solid var(--beige);border-radius:10px;padding:.75rem .9rem;margin:.35rem 0 .7rem;min-height:46px}
+input:focus,textarea:focus{outline:2px solid var(--rose);outline-offset:1px}
+.lbl{display:block;font-size:.92rem;color:var(--burg)}
+.btn{font:700 1rem Tajawal,sans-serif;background:var(--burg);color:var(--cream);border:0;border-radius:999px;padding:.8rem 1.6rem;min-height:46px;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--brown)}.btn:active{transform:scale(.98)}.btn:disabled{opacity:.55}
+.btn.sm{padding:.5rem 1.1rem;min-height:40px}
+.lnk{background:none;border:0;color:var(--rose);font:inherit;text-decoration:underline;cursor:pointer;padding:.5rem 0}
+.msg{color:var(--rose);margin:.5rem 0 0;min-height:1.4em}
+.cover{min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:2rem 1.4rem;max-width:460px;margin:0 auto;text-align:center}
+.cover .big{font:800 3.2rem/1 "Playfair Display",serif;letter-spacing:.08em;color:var(--burg);margin:0}
+.cover .tag{font:italic 500 1.3rem "Cormorant Garamond",serif;color:var(--rose);margin:.4rem 0 1.6rem}
+.cover form{text-align:right;border-top:1px solid var(--beige);padding-top:1.4rem}
+.hero{width:100%;height:46vh;max-height:420px;object-fit:cover;border:10px solid #fff;border-bottom-width:34px;box-shadow:0 10px 26px rgba(61,55,52,.18);transform:rotate(-.8deg);margin:.4rem 0 1.4rem}
+.date{color:var(--rose);margin:0}
+.count{font:600 1.1rem "Playfair Display",serif;color:var(--burg)}
+.quote{border-right:3px solid var(--rose);padding:.2rem 1rem;font-size:1.1rem;margin:1.2rem 0}
+.pics{display:flex;flex-wrap:wrap;gap:12px;margin:.8rem 0}
+.pola{margin:0;background:#fff;padding:7px 7px 20px;box-shadow:0 4px 12px rgba(61,55,52,.16);width:calc(50% - 6px);transform:rotate(-1.2deg)}
+.pola:nth-child(even){transform:rotate(1.2deg)}
+.pola:only-child{width:100%}
+.pola img,.pola video{width:100%;max-height:70vh;aspect-ratio:1;object-fit:cover;display:block}
+.meta{font-size:.88rem;color:var(--rose)}
+.body{white-space:pre-wrap;margin:.3rem 0}
+.mo{font:600 1.15rem "Cormorant Garamond",serif;color:var(--rose);border-bottom:1px solid var(--beige);padding-bottom:.3rem;margin:1.6rem 0 .8rem}
+.cm p{margin:.2rem 0;font-size:.93rem;background:var(--cream);border-radius:10px;padding:.35rem .7rem}
+.cm b{color:var(--burg)}
+.cf{display:flex;gap:.5rem;align-items:center}.cf input{margin:.4rem 0}
+.tabs{position:fixed;inset:auto 0 0 0;display:flex;background:var(--paper);border-top:1px solid var(--beige);padding:.4rem .6rem calc(.4rem + env(safe-area-inset-bottom));z-index:5}
+.tabs a,.tabs button{flex:1;text-align:center;text-decoration:none;font:500 .92rem Tajawal,sans-serif;color:var(--brown);padding:.7rem .2rem;border:0;background:none;border-radius:10px;min-height:46px;cursor:pointer}
+.tabs a.on{background:var(--beige);color:var(--burg);font-weight:700}
+@media(min-width:700px){.pola{width:calc(33.3% - 8px)}.pola:only-child{width:60%}}
+@media(prefers-reduced-motion:no-preference){main#view>*{animation:in .4s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+.tabs a,.tabs button{font-size:.82rem}
+.chat{max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:.6rem}
+.bub{background:var(--cream);border-radius:14px;padding:.5rem .8rem;max-width:85%}
+.bub.mine{background:var(--beige);margin-inline-start:auto}
+.bub p{margin:.1rem 0;white-space:pre-wrap}
+.bub img{max-width:100%;max-height:260px;border-radius:8px;display:block}
+.bub small{display:block;font-size:.8rem}
+.note{display:block;text-decoration:none;border-color:var(--rose);color:var(--burg)}
+
+.tabs a,.tabs button{font-size:.74rem;padding:.7rem .1rem}
+.ecv{width:100%;aspect-ratio:1;max-height:340px;object-fit:cover;border-radius:10px;margin-bottom:.6rem;display:block}
+.ecv.ph{display:flex;align-items:center;justify-content:center;background:var(--burg);color:var(--cream);font:800 2.4rem "Playfair Display",serif}
+.pl{background:var(--cream);border-radius:12px;padding:.7rem;margin:.6rem 0}
+.ctl{display:flex;gap:.5rem;justify-content:center}
+.pl input[type=range]{width:100%;padding:0;min-height:30px;border:0;background:none;accent-color:var(--burg)}
+.tm{display:flex;gap:.5rem;align-items:center;font-size:.9rem;direction:ltr;justify-content:space-between}
+.vl{display:flex;align-items:center;gap:.3rem;width:45%}
+.flt{display:flex;gap:.5rem;margin:.8rem 0}
+.rxs{display:flex;gap:.4rem;margin:.5rem 0}
+.rx{border:1px solid var(--beige);background:#fff;border-radius:999px;padding:.25rem .8rem;font:inherit;cursor:pointer}.rx.on{background:var(--beige)}
+.chk{display:inline-flex;align-items:center;margin-inline-end:1rem}.chk input{width:auto;min-height:0;margin:0 0 0 .4rem}
+.acts{display:flex;gap:1rem}
+.avatar-choice{display:flex;gap:.5rem;flex-wrap:wrap}.avatar-choice button{font-size:1.5rem;border:1px solid var(--beige);background:#fff;border-radius:12px;padding:.45rem .8rem}.avatar-choice button.on{background:var(--beige);border-color:var(--burg)}
+.profile-avatar{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 16px #3d373422;background:var(--cream);display:block;margin:0 auto .8rem}
+.profile-avatar.emoji{display:grid;place-items:center;font-size:3.2rem}
+.who-avatar{width:30px;height:30px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-inline-start:.25rem;border:1px solid var(--beige)}
+.who-avatar.emoji{display:inline-grid;place-items:center;font-size:1rem}
+
+/* OUR 2027 additions */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.7rem;margin:1rem 0}
+.feature-link{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--beige);border-radius:14px;padding:1rem;color:var(--burg);text-align:center}
+.feature-link b{display:block;font:600 1.05rem Alexandria,sans-serif}.feature-link small{display:block;margin-top:.25rem}
+.museum-item{display:flex;gap:.8rem;align-items:flex-start}.museum-item img,.museum-item video{width:108px;height:108px;object-fit:cover;border-radius:10px;background:var(--cream)}
+.yearbook-preview{background:#fff;padding:22px;color:#3D3734;direction:rtl;max-width:760px;margin:1rem auto;font-family:Tajawal,sans-serif}
+.yearbook-preview .yb-cover{text-align:center;padding:90px 15px 70px;border:1px solid #D9C4B8;margin-bottom:25px}
+.yearbook-preview h1,.yearbook-preview h2{color:#704D4D}.yearbook-preview .yb-page{page-break-after:always;padding:18px 5px;min-height:250px}
+.yearbook-preview img{max-width:100%;max-height:320px;object-fit:contain;margin:6px;border:5px solid #F2EAE4}
+@media print{.yearbook-preview{max-width:none}.yearbook-preview .yb-page{break-after:page}}
+.tabs{overflow-x:auto;justify-content:flex-start;scrollbar-width:thin}.tabs a,.tabs button{flex:0 0 auto;min-width:68px}
+
+/* OUR MUSEUM 3D */
+.m3d-shell{background:linear-gradient(145deg,#f7f0eb,#e7d8ce);border:1px solid var(--beige);border-radius:18px;padding:.7rem;box-shadow:0 12px 32px #3d37341a}
+.m3d-toolbar{display:flex;gap:.45rem;flex-wrap:wrap;margin:.7rem 0}
+.m3d-toolbar button,.m3d-pad button{border:1px solid var(--beige);background:#fff;color:var(--burg);border-radius:999px;padding:.55rem .9rem;font:700 .88rem Tajawal;cursor:pointer;min-height:42px}
+.m3d-toolbar button.active{background:var(--burg);color:#fff;border-color:var(--burg)}
+.m3d-stage{position:relative;width:100%;height:min(66vh,620px);min-height:360px;border-radius:14px;overflow:hidden;background:linear-gradient(#d9c4b8,#f2eae4 60%,#cdb8aa)}
+.m3d-stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.m3d-hud{position:absolute;top:10px;inset-inline:10px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.m3d-hud span{background:#fffD;border:1px solid #d9c4b8;border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:#704d4d}
+.m3d-pad{position:absolute;bottom:12px;inset-inline:12px;display:none;justify-content:space-between;align-items:end;pointer-events:none}
+.m3d-pad button{pointer-events:auto;width:48px;height:48px;padding:0;background:#fffD;font-size:1.1rem;touch-action:none}
+.m3d-pad .cluster{display:grid;grid-template-columns:repeat(3,48px);gap:5px}
+.m3d-pad .cluster button:nth-child(1){grid-column:2}.m3d-pad .cluster button:nth-child(2){grid-column:1;grid-row:2}.m3d-pad .cluster button:nth-child(3){grid-column:2;grid-row:2}.m3d-pad .cluster button:nth-child(4){grid-column:3;grid-row:2}
+.m3d-status{font-size:.88rem;color:var(--rose);min-height:1.5em;margin:.4rem 0}
+.m3d-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.5rem;align-items:end}
+.m3d-form label{display:block;font-size:.9rem;color:var(--burg)}.m3d-form input,.m3d-form select{margin:.2rem 0 .5rem}
+.m3d-legend{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:var(--rose);margin:.5rem 0}
+.m3d-modal{position:fixed;inset:0;background:#201a18aa;z-index:30;display:grid;place-items:center;padding:1rem}
+.m3d-modal>div{background:var(--paper);border:1px solid var(--beige);border-radius:16px;padding:1.2rem;max-width:440px;width:100%;max-height:80vh;overflow:auto}
+@media(max-width:600px){.m3d-stage{height:58vh;min-height:340px}.m3d-pad{display:flex}.m3d-toolbar button{font-size:.8rem;padding:.5rem .7rem}}
+
+
+/* OUR MUSEUM — memory wall */
+.museum-wall{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:1.15rem;padding:1.35rem .8rem 1.8rem;margin-top:1rem;border:1px solid #cdb8aa;border-radius:12px;background:repeating-linear-gradient(0deg,#e8d9cf 0px,#e8d9cf 2px,#eaded5 3px,#eaded5 58px);box-shadow:inset 0 2px 12px #704d4d12}
+.museum-wall:before{content:"OUR MEMORIES";position:absolute;top:-.8rem;right:1rem;background:var(--burg);color:var(--cream);padding:.2rem .8rem;border-radius:4px;font:italic 500 .95rem "Cormorant Garamond",serif;letter-spacing:.08em}
+.museum-frame{position:relative;min-width:0;background:#fff;padding:8px 8px 13px;box-shadow:0 5px 13px #3d37342b;transform:rotate(-1.5deg);transition:transform .2s,box-shadow .2s}
+.museum-frame:nth-child(3n){transform:rotate(1.7deg)}.museum-frame:nth-child(4n){transform:rotate(-2.3deg)}
+.museum-frame:hover{transform:rotate(0) translateY(-3px);box-shadow:0 9px 18px #3d37343a}
+.museum-frame:before{content:"";position:absolute;top:-7px;left:50%;width:13px;height:13px;transform:translateX(-50%);border-radius:50%;background:#a77f78;border:2px solid #f2eae4;box-shadow:0 2px 4px #3d373455;z-index:2}
+.museum-frame img,.museum-frame video{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:var(--cream)}
+.museum-frame h3{font-size:.95rem;margin:.55rem .1rem .15rem}.museum-frame .meta{font-size:.78rem}
+.museum-audio{background:#fff;padding:.9rem;border:1px solid var(--beige);border-radius:10px;box-shadow:0 4px 10px #3d37341a;grid-column:span 1;align-self:center}
+.museum-audio audio{width:100%;max-width:100%}
+.museum-friends-btn{display:block;width:100%;margin:.9rem 0 1rem;text-align:center;text-decoration:none}
+.museum-friend-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:.65rem;margin:.7rem 0 1.2rem}
+.museum-friend{display:block;text-decoration:none;text-align:center;background:#fff;border:1px solid var(--beige);border-radius:12px;padding:.85rem .5rem;color:var(--burg);box-shadow:0 3px 9px #3d373410}
+.museum-friend b{display:block}.museum-friend small{display:block;margin-top:.15rem}
+#museum-upload{max-width:720px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js" defer></script>
+<script>
+// Supabase > Project Settings > API
+// ضعي هنا Project URL و anon / publishable key فقط.
+// ممنوع منعًا باتًا وضع service_role key في هذا الملف.
+window.OUR_CONFIG = {
+  SUPABASE_URL: "https://fssgfqsyqpxoehpqugtc.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_gEiu6TD3cRNJJaj0YtFxhQ_WZ35RtWW"
+};
+</script>
+<script>
+(() => {
+const C = window.OUR_CONFIG || {};
+const $ = (s, r = document) => r.querySelector(s);
+const app = $('#app');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const QUOTES = [
+  'الصديقة الحقيقية تجعل الأيام العادية تستحق أن تُحفظ.',
+  'بعض الذكريات لا تحتاج مناسبة، يكفيها أن نكون معًا.',
+  'سنة كاملة من الضحك تستحق أن تُكتب.',
+  'الأماكن تتغير، وتبقى الوجوه التي نحبها.',
+  'ما نوثّقه اليوم سنبتسم له بعد سنوات.',
+  'الصداقة صفحة لا تُطوى مهما تقدّمت الأيام.'
+];
+const LOC = 'ar-SA-u-ca-gregory';
+const fmt = d => new Date(d + 'T00:00:00').toLocaleDateString(LOC, {day:'numeric', month:'long', year:'numeric'});
+const monthOf = d => new Date(d + 'T00:00:00').toLocaleDateString(LOC, {month:'long', year:'numeric'});
+
+if (!C.SUPABASE_URL || !C.SUPABASE_ANON_KEY) {
+  app.innerHTML = '<main class="narrow"><div class="card"><h1>OUR 2027</h1><p>افتحي الملف <b dir="ltr">js/config.js</b> وضعي رابط مشروع Supabase والمفتاح العام (anon / publishable).</p></div></main>';
+  return;
+}
+const sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY,
+  {auth: {persistSession: true, autoRefreshToken: true}});
+let me = null, recovery = false, listening = false, chan = null;
+const avatarSigned = Object.create(null);
+const avatarChoices = ["🌷","🦋","🎀","🌙","⭐","🍓","🤎","🪻","🐚","🕊️"];
+const isAvatarFile = value => typeof value === "string" && /\.(?:png|jpe?g|webp|gif|heic|heif)$/i.test(value) && value.includes("/");
+function avatarHTML(value, size="profile-avatar") {
+  if (isAvatarFile(value)) return avatarSigned[value] ? `<img class="${size}" src="${esc(avatarSigned[value])}" alt="الصورة الشخصية">` : `<span class="${size} emoji">🤎</span>`;
+  return `<span class="${size} emoji">${esc(value || "🤎")}</span>`;
+}
+async function refreshAvatarUrls(paths) {
+  const clean=[...new Set((paths||[]).filter(isAvatarFile))];
+  if(!clean.length)return;
+  const {data}=await sb.storage.from("museum-media").createSignedUrls(clean,3600);
+  (data||[]).forEach(x=>{if(x.signedUrl)avatarSigned[x.path]=x.signedUrl;});
+}
+
+sb.auth.onAuthStateChange((ev, s) => {
+  setTimeout(() => {
+    if (ev === 'PASSWORD_RECOVERY') { recovery = true; return resetView(); }
+    if (recovery) return;
+    if (ev === 'SIGNED_OUT' || !s) { me = null; return loginView(); }
+    if ((ev === 'INITIAL_SESSION' || ev === 'SIGNED_IN') && (!me || me.id !== s.user.id)) boot(s.user);
+  }, 0);
+});
+
+/* ---------- الدخول والتسجيل بالبريد وكلمة المرور ---------- */
+function loginView(mode = 'login') {
+  const isRegister = mode === 'register';
+  app.innerHTML = `<section class="cover">
+    <h1 class="big">OUR 2027</h1><p class="tag">A year worth remembering.</p>
+    <p class="en" style="font-size:1.2rem">Welcome to our little world</p>
+    <form id="auth-form" style="text-align:right;border-top:1px solid var(--beige);padding-top:1.4rem">
+      ${isRegister ? `<label class="lbl">اسمك<input name="display_name" maxlength="40" autocomplete="name" required placeholder="الاسم الذي سيظهر للصديقات"></label>` : ''}
+      <label class="lbl">البريد الإلكتروني<input name="email" type="email" dir="ltr" autocomplete="email" required placeholder="name@example.com"></label>
+      <label class="lbl">كلمة المرور<input name="password" type="password" dir="ltr" minlength="8" autocomplete="${isRegister?'new-password':'current-password'}" required placeholder="8 أحرف على الأقل"></label>
+      <button class="btn" style="width:100%">${isRegister?'إرسال طلب الانضمام':'دخول'}</button>
+      <p class="msg" id="auth-msg"></p>
+    </form>
+    <button type="button" class="lnk" id="auth-switch">${isRegister?'لديك حساب؟ تسجيل الدخول':'ليس لديك حساب؟ إنشاء حساب جديد'}</button>
+  </section>`;
+  $('#auth-switch').onclick = () => loginView(isRegister ? 'login' : 'register');
+  $('#auth-form').onsubmit = async e => {
+    e.preventDefault();
+    const f=e.target, b=f.querySelector('button'), msg=$('#auth-msg');
+    b.disabled=true; msg.textContent=isRegister?'جارٍ إرسال طلبك…':'جارٍ تسجيل الدخول…';
+    let holdButton=false;
+    try {
+      const email=f.elements.email.value.trim().toLowerCase();
+      const password=f.elements.password.value;
+      if(isRegister){
+        const display_name=f.elements.display_name.value.trim();
+        const {data,error}=await sb.auth.signUp({email,password,options:{data:{display_name}}});
+        if(error) throw error;
+        if(data.session && data.user) await boot(data.user);
+        else {
+          msg.textContent='تم إرسال طلب الانضمام. سيظهر لدى المالكة الآن، وقد تحتاجين لتأكيد البريد إذا كان تأكيد البريد مفعّلًا في إعدادات المشروع.';
+          holdButton=true;
+        }
+      } else {
+        const {data,error}=await sb.auth.signInWithPassword({email,password});
+        if(error) throw error;
+        if(data.user) await boot(data.user);
+      }
+    } catch(err){ msg.textContent=(isRegister?'تعذّر إنشاء الطلب: ':'تعذّر تسجيل الدخول: ')+(err.message||'حدث خطأ غير متوقع.'); }
+    finally { if(document.contains(b) && !holdButton) b.disabled=false; }
+  };
+}
+
+function approvalStatusView(status) {
+  const rejected=status==='rejected';
+  app.innerHTML=`<section class="cover"><h1 class="big" style="font-size:2.5rem">OUR 2027</h1>
+    <p class="tag">A year worth remembering.</p>
+    <div class="card"><h2>${rejected?'لم تتم الموافقة على الطلب':'طلبك قيد المراجعة'}</h2>
+    <p>${rejected?'لم تتم الموافقة على انضمامك حاليًا. يمكنك التواصل مع مالكة الموقع.':'وصل طلب انضمامك إلى المالكة بنجاح. ستتمكنين من دخول الموقع فور موافقتها على طلبك.'}</p>
+    <p class="meta">${rejected?'ACCOUNT NOT APPROVED':'WAITING FOR OWNER APPROVAL'}</p>
+    <button class="btn" id="pending-out">تسجيل الخروج</button></div></section>`;
+  $('#pending-out').onclick=()=>sb.auth.signOut();
+}
+
+function resetView() {
+  app.innerHTML = `<section class="cover"><h1 class="big" style="font-size:2.2rem">OUR 2027</h1>
+    <p class="tag">اختاري كلمة مرور جديدة</p>
+    <form id="rf"><input name="p" type="password" dir="ltr" minlength="8" autocomplete="new-password" placeholder="8 أحرف على الأقل" required>
+    <button class="btn" style="width:100%">حفظ</button><p class="msg" id="rm"></p></form></section>`;
+  $('#rf').onsubmit = async e => {
+    e.preventDefault();
+    const {error} = await sb.auth.updateUser({password: e.target.elements.p.value});
+    if (error) { $('#rm').textContent = 'تعذّر الحفظ: ' + error.message; return; }
+    recovery = false; history.replaceState(null, '', location.pathname);
+    const {data} = await sb.auth.getSession();
+    data.session ? boot(data.session.user) : loginView();
+  };
+}
+
+async function boot(user) {
+  const {data, error} = await sb.from('profiles')
+    .select('id,role,is_active,approval_status,display_name,avatar_path,bio,interests,created_at')
+    .eq('id', user.id).maybeSingle();
+  if (error || !data) {
+    app.innerHTML = `<main class="narrow"><div class="card"><h2>تعذّر تحميل الحساب</h2><p>${esc(error?.message||'لم يتم العثور على ملف الحساب.')}</p><button class="btn" id="o2">خروج</button></div></main>`;
+    $('#o2').onclick = () => sb.auth.signOut();
+    return;
+  }
+  me = data;
+  try { const {data: peopleAvatars}=await sb.from("profiles").select("avatar_path").eq("is_active",true).eq("approval_status","approved"); await refreshAvatarUrls((peopleAvatars||[]).map(x=>x.avatar_path)); } catch (_) {}
+  if (data.approval_status === 'rejected') return approvalStatusView('rejected');
+  // Fail closed: every non-owner must have explicit approval before the app UI loads.
+  if (data.role !== 'owner' && data.approval_status !== 'approved') {
+    return approvalStatusView('pending');
+  }
+  if (!data.is_active) {
+    app.innerHTML = '<main class="narrow"><div class="card"><h2>الحساب غير مفعّل</h2><p>تواصلي مع مالكة الموقع.</p><button class="btn" id="o2">خروج</button></div></main>';
+    $('#o2').onclick = () => sb.auth.signOut();
+    return;
+  }
+  if (!data.display_name || data.display_name === "عضوة جديدة") return profileSetupView();
+  shell(); route();
+}
+
+function profileSetupView() {
+  let chosen = avatarChoices.includes(me.avatar_path) ? me.avatar_path : "🌷";
+  app.innerHTML = `<section class="cover"><h1 class="big" style="font-size:2.5rem">OUR 2027</h1><p class="tag">خلّينا نتعرّف عليكِ</p><form id="pf"><label class="lbl">الاسم الذي سيظهر للصديقات<input name="name" maxlength="40" required placeholder="اكتبي اسمك" value="${esc(me.display_name||"")}"></label><span class="lbl">اختاري صورة رمزية</span><div class="avatar-choice">${avatarChoices.map(a=>`<button type="button" data-a="${a}" class="${a===chosen?'on':''}">${a}</button>`).join('')}</div><label class="lbl" style="margin-top:1rem">نبذة قصيرة (اختياري)<textarea name="bio" rows="2" maxlength="250" placeholder="اكتبي شيئًا بسيطًا عنك">${esc(me.bio||"")}</textarea></label><button class="btn" style="width:100%">حفظ والدخول</button><p class="msg" id="pfm"></p></form></section>`;
+  app.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{chosen=b.dataset.a;app.querySelectorAll('[data-a]').forEach(x=>x.classList.toggle('on',x===b));});
+  $('#pf').onsubmit=async e=>{e.preventDefault();const f=e.target,btn=f.querySelector('button[type=submit],button');btn.disabled=true;$('#pfm').textContent='جارٍ الحفظ…';const {data,error}=await sb.from('profiles').update({display_name:f.elements.name.value.trim(),avatar_path:chosen,bio:f.elements.bio.value.trim()||null}).eq('id',me.id).select('id,role,is_active,approval_status,display_name,avatar_path,bio,interests,created_at').single();if(error){$('#pfm').textContent='تعذّر الحفظ: '+error.message;btn.disabled=false;return;}me=data;shell();route();};
+}
+
+async function profile(v) {
+  const current=me.avatar_path||"🌷";
+  v.innerHTML=`<h1>ملفي الشخصي<small>MY PROFILE</small></h1><section class="card" style="text-align:center"><div id="profile-avatar-preview">${avatarHTML(current)}</div><p class="meta">هذه هي الصورة والبيانات التي تظهر للصديقات.</p><form id="profile-edit" style="text-align:right"><label class="lbl">الاسم الظاهر<input name="name" maxlength="40" required value="${esc(me.display_name||"")}"></label><label class="lbl">تغيير الصورة من جهازك<input type="file" name="avatar" accept="image/png,image/jpeg,image/webp,image/gif,image/heic,image/heif"></label><small>الحد الأقصى 8MB. يمكنك اختيار صورة جديدة في أي وقت.</small><p class="meta">أو اختاري رمزًا بدل الصورة</p><div class="avatar-choice">${avatarChoices.map(a=>`<button type="button" data-a="${a}" class="${a===current?'on':''}">${a}</button>`).join('')}</div><label class="lbl" style="margin-top:1rem">نبذة عني<textarea name="bio" rows="3" maxlength="250" placeholder="اكتبي نبذة قصيرة">${esc(me.bio||"")}</textarea></label><label class="lbl">اهتماماتي<textarea name="interests" rows="2" maxlength="250" placeholder="أشياء أحبها…">${esc(me.interests||"")}</textarea></label><button type="submit" class="btn" style="width:100%">حفظ التعديلات</button><p class="msg" id="profile-msg" role="status" aria-live="polite"></p></form></section>`;
+  let chosen=avatarChoices.includes(current)?current:(isAvatarFile(current)?current:"🌷");
+  const preview=$('#profile-avatar-preview');
+  v.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{chosen=b.dataset.a;const input=$('#profile-edit').elements.avatar;input.value='';v.querySelectorAll('[data-a]').forEach(x=>x.classList.toggle('on',x===b));preview.innerHTML=avatarHTML(chosen);});
+  $('#profile-edit').elements.avatar.onchange=e=>{const file=e.target.files[0];if(!file)return;chosen=null;v.querySelectorAll('[data-a]').forEach(x=>x.classList.remove('on'));const reader=new FileReader();reader.onload=()=>{preview.innerHTML=`<img class="profile-avatar" src="${reader.result}" alt="معاينة الصورة الشخصية">`;};reader.readAsDataURL(file);};
+  $('#profile-edit').onsubmit=async e=>{
+    e.preventDefault();const f=e.target,b=f.querySelector('button[type="submit"]'),msg=$('#profile-msg');if(!b)return;b.disabled=true;msg.textContent='جارٍ حفظ التعديلات…';
+    try{
+      const file=f.elements.avatar.files[0];let nextAvatar=chosen||"🌷";
+      if(file){if(!file.type.startsWith('image/'))throw new Error('اختاري ملف صورة صالحًا.');if(file.size>8*1024*1024)throw new Error('حجم الصورة أكبر من 8MB.');const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg';nextAvatar=`${me.id}/profile-${crypto.randomUUID()}.${ext}`;const up=await sb.storage.from('museum-media').upload(nextAvatar,file,{contentType:file.type,upsert:false});if(up.error)throw up.error;}
+      const update={display_name:f.elements.name.value.trim(),avatar_path:nextAvatar,bio:f.elements.bio.value.trim()||null,interests:f.elements.interests.value.trim()||null};
+      const {data,error}=await sb.from('profiles').update(update).eq('id',me.id).select('id,role,is_active,approval_status,display_name,avatar_path,bio,interests,created_at').single();
+      if(error){if(file)await sb.storage.from('museum-media').remove([nextAvatar]);throw error;}
+      me=data;if(file)await refreshAvatarUrls([nextAvatar]);shell();location.hash='#/profile';route();
+    }catch(err){msg.textContent='تعذّر الحفظ: '+(err.message||'حدث خطأ غير متوقع.');b.disabled=false;}
+  };
+}
+
+/* ---------- الهيكل والتنقل ---------- */
+function shell() {
+  app.innerHTML = `<header class="top"><a href="#/home" class="logo"><b>OUR 2027</b><small>A year worth remembering.</small></a><span class="who">${avatarHTML(me.avatar_path,"who-avatar")} ${esc(me.display_name)}</span></header>
+    <main id="view"></main>
+    <nav class="tabs"><a href="#/home" data-r="home">الرئيسية</a><a href="#/profile" data-r="profile">ملفي</a><a href="#/memories" data-r="memories">الذكريات</a><a href="#/messages" data-r="messages">رسائلنا</a><a href="#/future" data-r="future">المستقبل</a><a href="#/podcast" data-r="podcast">البودكاست</a><a href="#/museum" data-r="museum">المتحف</a><a href="#/machine" data-r="machine">آلة الذكريات</a><a href="#/profiles" data-r="profiles">الصديقات</a><a href="#/yearbook" data-r="yearbook">كتابنا</a>${me.role === 'owner' ? '<a href="#/members" data-r="members">إدارة العضوات</a>' : ''}<button id="out">خروج</button></nav>`;
+  $('#out').onclick = () => sb.auth.signOut();
+  if (!listening) { window.addEventListener('hashchange', () => me && route()); listening = true; }
+}
+function route() {
+  const r = location.hash.replace('#/', '') || 'home';
+  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.r === r.split('-')[0]));
+  const v = $('#view'); if (v._museumCleanup) { v._museumCleanup(); v._museumCleanup=null; } window.scrollTo(0, 0);
+  if (chan && r !== 'messages') { sb.removeChannel(chan); chan = null; }
+  if (playing) playing.pause();
+  if (r.startsWith('museum-')) { museum(v); return; }
+  ({memories, messages, future, podcast, 'podcast-new': podcastNew, members: memberAdmin, museum, machine, yearbook, profile, profilesDirectory}[r] || home)(v);
+}
+
+
+/* ---------- ملفات الصديقات ---------- */
+async function profilesDirectory(v){
+  v.innerHTML=`<h1>ملفات الصديقات<small>OUR PEOPLE</small></h1><p class="meta">مساحة نتعرّف فيها على بعض أكثر.</p><div id="friends-profiles"><p class="msg">جارٍ تحميل الملفات…</p></div>`;
+  const box=$('#friends-profiles');
+  const {data,error}=await sb.rpc('our27_list_approved_profiles');
+  if(error){box.innerHTML=`<section class="card"><p class="msg">تعذّر تحميل ملفات الصديقات. يلزم تفعيل صلاحية عرض الملفات للعضوات المقبولات في قاعدة البيانات.</p><small>${esc(error.message)}</small></section>`;return;}
+  const rows=(data||[]).filter(x=>x.id!==me.id);
+  await refreshAvatarUrls((data||[]).map(x=>x.avatar_path));
+  const mine=(data||[]).find(x=>x.id===me.id);
+  const all=[...(mine?[mine]:[]),...rows];
+  box.innerHTML=all.length?`<div class="feature-grid">${all.map(x=>`<article class="card" style="text-align:center;margin:0"><div>${avatarHTML(x.avatar_path)}</div><h2>${esc(x.display_name||'عضوة')}</h2>${x.id===me.id?'<span class="meta">ملفي الشخصي</span>':''}<p class="body">${esc(x.bio||'لم تضف نبذة بعد.')}</p>${x.interests?`<p class="meta">♡ ${esc(x.interests)}</p>`:''}${x.id===me.id?'<a class="btn sm" style="display:inline-block;text-decoration:none" href="#/profile">تعديل ملفي</a>':''}</article>`).join('')}</div>`:'<p class="msg">لا توجد ملفات لعرضها بعد.</p>';
+}
+
+
+async function memberAdmin(v) {
+  if (me.role !== 'owner') { v.innerHTML='<div class="card">غير مصرح.</div>'; return; }
+  v.innerHTML=`<h1>إدارة العضوات</h1><p class="en">MEMBER REQUESTS</p>
+    <section class="card"><h2>طلبات الانضمام الجديدة</h2><p class="meta">تظهر الطلبات هنا فور إنشاء الحساب.</p><div id="member-requests"><p class="msg">جارٍ تحميل الطلبات…</p></div><p class="msg" id="member-admin-msg"></p></section>
+    <section class="card"><h2>العضوات المقبولات</h2><div id="approved-members"><p class="msg">جارٍ التحميل…</p></div></section>`;
+  const requests=$('#member-requests'), approved=$('#approved-members'), msg=$('#member-admin-msg');
+  async function refresh(){
+    const [pendingRes, activeRes]=await Promise.all([
+      sb.rpc('our27_list_member_requests'),
+      sb.from('profiles').select('id,display_name,avatar_path').eq('is_active',true).eq('approval_status','approved').eq('role','member').order('display_name')
+    ]);
+    if(pendingRes.error){requests.innerHTML=`<p class="msg">تعذّر تحميل الطلبات: ${esc(pendingRes.error.message)}</p>`;}
+    else if(!pendingRes.data?.length){requests.innerHTML='<p class="msg">لا توجد طلبات معلّقة حاليًا.</p>';}
+    else requests.innerHTML=pendingRes.data.map(x=>`<article class="pl"><b>${esc(x.display_name||'عضوة جديدة')}</b><p dir="ltr" style="text-align:right;margin:.2rem 0">${esc(x.email||'لا يوجد بريد مسجل')}</p><small>${x.created_at?new Date(x.created_at).toLocaleString(LOC):''}</small><div class="m3d-toolbar"><button data-review="approve" data-id="${esc(x.id)}">قبول العضوة</button><button data-review="reject" data-id="${esc(x.id)}">رفض الطلب</button></div></article>`).join('');
+    if(!activeRes.error) await refreshAvatarUrls((activeRes.data||[]).map(x=>x.avatar_path));
+    if(activeRes.error) approved.innerHTML=`<p class="msg">تعذّر تحميل العضوات: ${esc(activeRes.error.message)}</p>`;
+    else approved.innerHTML=activeRes.data?.length?activeRes.data.map(x=>`<p>🌷 ${avatarHTML(x.avatar_path,'who-avatar')} ${esc(x.display_name||'عضوة')}</p>`).join(''):'<p class="msg">لا توجد عضوات مقبولات بعد.</p>';
+    requests.querySelectorAll('[data-review]').forEach(b=>b.onclick=async()=>{
+      const decision=b.dataset.review, id=b.dataset.id;
+      if(decision==='reject'&&!confirm('هل تريدين رفض طلب هذه العضوة؟'))return;
+      b.disabled=true;msg.textContent='جارٍ حفظ القرار…';
+      const {error}=await sb.rpc('our27_review_member',{p_member_id:id,p_decision:decision});
+      if(error){msg.textContent='تعذّر حفظ القرار: '+error.message;b.disabled=false;return;}
+      msg.textContent=decision==='approve'?'تم قبول العضوة وتفعيل حسابها.':'تم رفض الطلب.';
+      await refresh();
+    });
+  }
+  await refresh();
+}
+
+async function urls(paths, bucket = 'photos') {
+  if (!paths.length) return {};
+  const {data} = await sb.storage.from(bucket).createSignedUrls(paths, 3600);
+  const m = {}; (data || []).forEach(x => { if (x.signedUrl) m[x.path] = x.signedUrl; });
+  return m;
+}
+
+/* ---------- الرئيسية ---------- */
+async function home(v) {
+  const now = new Date(), start = new Date(2027, 0, 1);
+  const diff = Math.floor((now - start) / 864e5);
+  const count = diff >= 0 ? `اليوم ${diff + 1} من OUR 2027` : `يبدأ OUR 2027 بعد ${-diff} يومًا`;
+  const doy = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 864e5);
+  v.innerHTML = '<p class="msg">…</p>';
+  const [mem, ph, ul, pe] = await Promise.all([
+    sb.from('memories').select('id,title,body,memory_date,profiles(display_name)')
+      .order('memory_date', {ascending: false}).order('created_at', {ascending: false}).limit(3),
+    sb.from('photos').select('storage_path').eq('media_type', 'image').order('created_at', {ascending: false}).limit(1),
+    sb.from('my_unlocked_letters').select('id', {count: 'exact', head: true}),
+    sb.from('podcast_episodes').select('id,title,episode_number,audio_path,cover_path,duration_seconds').eq('status', 'published').order('published_at', {ascending: false}).limit(1)
+  ]);
+  const hero = ph.data && ph.data[0] ? (await urls([ph.data[0].storage_path]))[ph.data[0].storage_path] : null;
+  const list = (mem.data || []).map(m => `<article class="card"><div class="meta">${esc(m.profiles?.display_name)} · ${fmt(m.memory_date)}</div>
+    <h2>${esc(m.title)}</h2><p class="body">${esc(m.body.slice(0, 140))}${m.body.length > 140 ? '…' : ''}</p></article>`).join('');
+  const le = pe.data && pe.data[0];
+  const lcv = le && le.cover_path ? (await urls([le.cover_path], 'podcast-covers'))[le.cover_path] : null;
+  const lp = le ? `<article class="card"><div class="meta en">LATEST PODCAST EPISODE</div>
+    ${lcv ? `<img class="ecv" src="${esc(lcv)}" alt="">` : ''}<h2>EP ${String(le.episode_number).padStart(2, '0')} · ${esc(le.title)}</h2>
+    ${le.audio_path ? playerHTML(le) : ''}<a href="#/podcast">كل الحلقات</a></article>` : '';
+  v.innerHTML = `<h1>أهلًا ${esc(me.display_name)}<small>Welcome back</small></h1>
+    <p class="date">${now.toLocaleDateString(LOC, {weekday:'long', day:'numeric', month:'long', year:'numeric'})}</p>
+    <p class="count">${count}</p>
+    ${ul.count ? '<a class="card note" href="#/future">🔔 لديك رسائل في صندوق المستقبل حان موعد فتحها</a>' : ''}
+    ${hero ? `<img class="hero" src="${esc(hero)}" alt="">` : ''}
+    <p class="quote">${QUOTES[doy % QUOTES.length]}</p>
+    ${lp}<h2>آخر الذكريات</h2>${list || '<p class="msg">لا توجد ذكريات بعد.</p>'}
+    <a class="btn" style="display:inline-block;text-decoration:none" href="#/memories">إضافة ذكرى</a>`;
+  if (le && le.audio_path) bindPlayer($('.pl', v), le);
+}
+
+/* ---------- مجلة الذكريات ---------- */
+async function memories(v) {
+  const today = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  v.innerHTML = `<h1>مجلة الذكريات<small>Memory Journal</small></h1>
+    <form id="mf" class="card"><h2>ذكرى جديدة</h2>
+      <input name="title" placeholder="عنوان التدوينة" maxlength="150" required>
+      <textarea name="body" rows="5" placeholder="اكتبي ذكرى هذا اليوم…" maxlength="20000" required></textarea>
+      <label class="lbl">التاريخ<input type="date" name="mdate" value="${today}" required></label>
+      <label class="lbl">صور أو فيديو (اختياري)<input type="file" name="files" accept="image/*,video/mp4,video/webm,video/quicktime" multiple></label>
+      <button class="btn">نشر الذكرى</button><p class="msg" id="mm"></p></form>
+    <div id="list"></div>`;
+  const f = $('#mf'), mm = $('#mm');
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const b = $('button', f); b.disabled = true; mm.textContent = 'جارٍ النشر…';
+    try {
+      const files = [...f.elements.files.files];
+      for (const x of files) {
+        if (!/^(image|video)\//.test(x.type)) throw new Error('نوع ملف غير مدعوم');
+        if (x.size > 50 * 1048576) throw new Error('الملف أكبر من 50MB');
+      }
+      const {data: mem, error} = await sb.from('memories')
+        .insert({title: f.elements.title.value.trim(), body: f.elements.body.value.trim(), memory_date: f.elements.mdate.value})
+        .select('id').single();
+      if (error) throw error;
+      for (const x of files) {
+        const ext = (x.name.split('.').pop() || 'bin').toLowerCase().replace(/[^a-z0-9]/g, '');
+        const path = `${me.id}/${crypto.randomUUID()}.${ext}`;
+        const up = await sb.storage.from('photos').upload(path, x, {contentType: x.type});
+        if (up.error) throw up.error;
+        const r = await sb.from('photos').insert({memory_id: mem.id, storage_path: path,
+          media_type: x.type.startsWith('video') ? 'video' : 'image', mime_type: x.type, size_bytes: x.size, taken_on: f.elements.mdate.value});
+        if (r.error) throw r.error;
+      }
+      f.reset(); f.elements.mdate.value = today; mm.textContent = 'تم النشر ✓';
+      await list();
+    } catch (err) { mm.textContent = 'تعذّر النشر: ' + (err.message || 'خطأ غير معروف'); }
+    b.disabled = false;
+  };
+  await list();
+}
+
+async function list() {
+  const box = $('#list');
+  const {data, error} = await sb.from('memories')
+    .select('id,title,body,memory_date,author_id,profiles(display_name),photos(storage_path,media_type),comments(id,body,created_at,profiles(display_name))')
+    .order('memory_date', {ascending: false}).order('created_at', {ascending: false}).limit(40);
+  if (error) { box.innerHTML = '<p class="msg">تعذّر تحميل الذكريات.</p>'; return; }
+  if (!data.length) { box.innerHTML = '<p class="msg">لا توجد ذكريات بعد. كوني أول من يكتب ✨</p>'; return; }
+  const map = await urls(data.flatMap(m => m.photos.map(p => p.storage_path)));
+  const byId = Object.fromEntries(data.map(m => [m.id, m]));
+  let last = '';
+  box.innerHTML = data.map(m => {
+    const key = monthOf(m.memory_date), head = key !== last ? `<h3 class="mo">${key}</h3>` : ''; last = key;
+    const pics = m.photos.map(p => { const u = map[p.storage_path]; if (!u) return '';
+      return `<figure class="pola">${p.media_type === 'video'
+        ? `<video src="${esc(u)}" controls playsinline preload="metadata"></video>`
+        : `<img src="${esc(u)}" loading="lazy" alt="">`}</figure>`; }).join('');
+    const cms = [...m.comments].sort((a, b) => a.created_at.localeCompare(b.created_at))
+      .map(c => `<p><b>${esc(c.profiles?.display_name)}:</b> ${esc(c.body)}</p>`).join('');
+    const can = m.author_id === me.id || me.role === 'owner';
+    return head + `<article class="card" data-id="${m.id}"><div class="meta">${esc(m.profiles?.display_name)} · ${fmt(m.memory_date)}</div>
+      <h2>${esc(m.title)}</h2><p class="body">${esc(m.body)}</p><div class="pics">${pics}</div>
+      <div class="cm">${cms}</div>
+      <form class="cf"><input placeholder="اكتبي تعليقًا" maxlength="2000" required><button class="btn sm">إرسال</button></form>
+      ${can ? '<button class="lnk del">حذف الذكرى</button>' : ''}</article>`;
+  }).join('');
+  box.onsubmit = async e => {
+    e.preventDefault();
+    const card = e.target.closest('article'), inp = $('input', e.target);
+    const {error: er} = await sb.from('comments').insert({memory_id: card.dataset.id, body: inp.value.trim()});
+    if (er) { alert('تعذّر إرسال التعليق'); return; }
+    list();
+  };
+  box.onclick = async e => {
+    if (!e.target.classList.contains('del')) return;
+    const m = byId[e.target.closest('article').dataset.id];
+    if (!confirm('حذف هذه الذكرى وصورها نهائيًا؟')) return;
+    const paths = m.photos.map(p => p.storage_path);
+    if (paths.length) await sb.storage.from('photos').remove(paths);
+    const {error: er} = await sb.from('memories').delete().eq('id', m.id);
+    if (er) { alert('تعذّر الحذف'); return; }
+    list();
+  };
+}
+
+/* ---------- رسائلنا ---------- */
+async function people() {
+  const {data} = await sb.from('profiles').select('id,display_name,avatar_path').order('display_name');
+  const rows=data||[]; await refreshAvatarUrls(rows.map(p=>p.avatar_path)); return rows;
+}
+async function messages(v) {
+  const ppl = await people();
+  const names = Object.fromEntries(ppl.map(p => [p.id, p.display_name]));
+  const others = ppl.filter(p => p.id !== me.id);
+  v.innerHTML = `<h1>رسائلنا<small>Our Messages</small></h1>
+    <label class="lbl">المحادثة<select id="to"><option value="">المجموعة (الجميع)</option>${others.map(p => `<option value="${p.id}">${esc(p.display_name)} (خاص)</option>`).join('')}</select></label>
+    <div id="chat" class="card chat"></div>
+    <form id="sf" class="card"><input name="text" placeholder="اكتبي رسالة…" maxlength="4000" autocomplete="off">
+      <label class="lbl">صورة (اختياري)<input type="file" name="img" accept="image/jpeg,image/png,image/webp,image/heic,image/heif"></label>
+      <button class="btn">إرسال</button><p class="msg" id="sm"></p></form>`;
+  const to = () => $('#to').value;
+  async function load() {
+    const chat = $('#chat'); if (!chat) return;
+    let q = sb.from('messages').select('id,sender_id,recipient_id,body,image_path,created_at')
+      .order('created_at', {ascending: false}).limit(100);
+    q = to() ? q.or(`and(sender_id.eq.${me.id},recipient_id.eq.${to()}),and(sender_id.eq.${to()},recipient_id.eq.${me.id})`)
+             : q.is('recipient_id', null);
+    const {data, error} = await q;
+    if (error) { chat.innerHTML = '<p class="msg">تعذّر تحميل الرسائل.</p>'; return; }
+    const rows = data.reverse();
+    const map = await urls(rows.filter(m => m.image_path).map(m => m.image_path), 'attachments');
+    chat.innerHTML = rows.length ? rows.map(m => {
+      const mine = m.sender_id === me.id, can = mine || (me.role === 'owner' && !m.recipient_id);
+      const t = new Date(m.created_at).toLocaleString(LOC, {day:'numeric', month:'short', hour:'numeric', minute:'2-digit'});
+      return `<div class="bub ${mine ? 'mine' : ''}" data-id="${m.id}" data-img="${esc(m.image_path || '')}">
+        <b>${esc(mine ? 'أنا' : names[m.sender_id] || 'عضوة')}</b>${m.body ? `<p>${esc(m.body)}</p>` : ''}
+        ${m.image_path && map[m.image_path] ? `<img src="${esc(map[m.image_path])}" alt="">` : ''}
+        <small>${t}</small>${can ? '<button class="lnk del">حذف</button>' : ''}</div>`;
+    }).join('') : '<p class="msg">لا رسائل بعد. ابدئي المحادثة 💌</p>';
+    chat.scrollTop = chat.scrollHeight;
+  }
+  $('#to').onchange = load;
+  $('#chat').onclick = async e => {
+    if (!e.target.classList.contains('del')) return;
+    const b = e.target.closest('.bub');
+    if (!confirm('حذف هذه الرسالة؟')) return;
+    const {error} = await sb.from('messages').delete().eq('id', b.dataset.id);
+    if (error) { alert('تعذّر الحذف'); return; }
+    if (b.dataset.img) await sb.storage.from('attachments').remove([b.dataset.img]);
+    load();
+  };
+  $('#sf').onsubmit = async e => {
+    e.preventDefault();
+    const f = e.target, btn = $('button', f), sm = $('#sm');
+    const text = f.elements.text.value.trim(), file = f.elements.img.files[0];
+    if (!text && !file) { sm.textContent = 'اكتبي نصًا أو أرفقي صورة.'; return; }
+    btn.disabled = true; sm.textContent = ''; let path = null;
+    try {
+      if (file) {
+        if (!/^image\//.test(file.type)) throw new Error('الصور فقط');
+        if (file.size > 10 * 1048576) throw new Error('الصورة أكبر من 10MB');
+        const ext = (file.name.split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '');
+        path = `${me.id}/${crypto.randomUUID()}.${ext}`;
+        const up = await sb.storage.from('attachments').upload(path, file, {contentType: file.type});
+        if (up.error) throw up.error;
+      }
+      const {error} = await sb.from('messages').insert({recipient_id: to() || null, body: text || null, image_path: path});
+      if (error) { if (path) await sb.storage.from('attachments').remove([path]); throw error; }
+      f.reset(); await load();
+    } catch (err) { sm.textContent = 'تعذّر الإرسال: ' + (err.message || 'خطأ غير معروف'); }
+    btn.disabled = false;
+  };
+  if (chan) sb.removeChannel(chan);
+  chan = sb.channel('msgs').on('postgres_changes', {event: '*', schema: 'public', table: 'messages'}, () => load()).subscribe();
+  await load();
+}
+
+/* ---------- صندوق المستقبل ---------- */
+async function future(v) {
+  const ppl = await people();
+  const names = Object.fromEntries(ppl.map(p => [p.id, p.display_name]));
+  const d = new Date(Date.now() + 10 * 6e4);
+  const min = new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
+  v.innerHTML = `<h1>صندوق المستقبل<small>Future Box</small></h1>
+    <form id="ff" class="card"><h2>رسالة جديدة</h2>
+      <input name="title" placeholder="عنوان الرسالة" maxlength="120" required>
+      <textarea name="body" rows="5" placeholder="اكتبي لنفسك أو لصديقاتك…" maxlength="10000" required></textarea>
+      <label class="lbl">لمن؟<select name="aud"><option value="self">لنفسي فقط</option><option value="group">للمجموعة كلها</option></select></label>
+      <label class="lbl">موعد الفتح<input type="datetime-local" name="when" min="${min}" required></label>
+      <p class="msg">بعد الإغلاق لا يمكن تعديل الرسالة أو موعدها، ولا تُقرأ قبل الموعد.</p>
+      <button class="btn">إغلاق الرسالة في الصندوق</button><p class="msg" id="fm"></p></form>
+    <div id="fl"></div>`;
+  async function render() {
+    const box = $('#fl');
+    const [ls, fr] = await Promise.all([
+      sb.from('future_letters').select('id,author_id,audience,unlock_at').order('unlock_at', {ascending: true}),
+      sb.from('my_unlocked_letters').select('id')
+    ]);
+    if (ls.error) { box.innerHTML = '<p class="msg">تعذّر تحميل الصندوق.</p>'; return; }
+    const fresh = new Set((fr.data || []).map(x => x.id));
+    box.innerHTML = ls.data.length ? ls.data.map(l => {
+      const open = new Date(l.unlock_at) <= new Date();
+      const when = new Date(l.unlock_at).toLocaleString(LOC, {day:'numeric', month:'long', year:'numeric', hour:'numeric', minute:'2-digit'});
+      const can = l.author_id === me.id || me.role === 'owner';
+      return `<article class="card" data-id="${l.id}"><div class="meta">${esc(names[l.author_id] || 'عضوة')} · ${l.audience === 'group' ? 'للمجموعة' : 'لنفسها'}</div>
+        ${open ? `<button class="btn sm rd">${fresh.has(l.id) ? 'حان الموعد 🔔 افتحي' : 'قراءة'}</button><div class="out"></div>`
+               : `<p>🔒 مغلقة حتى ${when}</p>`}
+        ${can ? '<button class="lnk del">حذف</button>' : ''}</article>`;
+    }).join('') : '<p class="msg">الصندوق فارغ. اكتبي أول رسالة لمستقبلنا ✉️</p>';
+  }
+  $('#ff').onsubmit = async e => {
+    e.preventDefault();
+    const f = e.target, fm = $('#fm'), when = new Date(f.elements.when.value);
+    if (!(when.getTime() > Date.now() + 5 * 6e4)) { fm.textContent = 'اختاري موعدًا في المستقبل.'; return; }
+    const {error} = await sb.from('future_letters').insert({title: f.elements.title.value.trim(),
+      body: f.elements.body.value.trim(), audience: f.elements.aud.value, unlock_at: when.toISOString()});
+    if (error) { fm.textContent = 'تعذّر الحفظ: ' + error.message; return; }
+    f.reset(); fm.textContent = 'تم إغلاق الرسالة في الصندوق ✓'; render();
+  };
+  $('#fl').onclick = async e => {
+    const card = e.target.closest('article'); if (!card) return;
+    if (e.target.classList.contains('rd')) {
+      const {data, error} = await sb.rpc('open_future_letter', {p_id: card.dataset.id});
+      const out = $('.out', card);
+      if (error || !data || !data.length) { out.innerHTML = '<p class="msg">لم يحن الموعد بعد.</p>'; return; }
+      out.innerHTML = `<h2>${esc(data[0].r_title)}</h2><p class="body">${esc(data[0].r_body)}</p>`;
+      e.target.textContent = 'قراءة';
+    } else if (e.target.classList.contains('del')) {
+      if (!confirm('حذف هذه الرسالة نهائيًا؟')) return;
+      const {error} = await sb.from('future_letters').delete().eq('id', card.dataset.id);
+      if (error) { alert('تعذّر الحذف'); return; }
+      render();
+    }
+  };
+  await render();
+}
+
+/* ---------- OUR PODCAST ---------- */
+let editEp = null, playing = null;
+const T = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const EXT = {'audio/mpeg':'mp3','audio/mp3':'mp3','audio/mp4':'m4a','audio/x-m4a':'m4a','audio/m4a':'m4a','audio/aac':'aac','audio/wav':'wav','audio/x-wav':'wav','audio/webm':'webm','audio/ogg':'ogg'};
+const playerHTML = ep => `<div class="pl"><audio preload="none"></audio>
+  <div class="ctl"><button type="button" class="btn sm" data-a="b">−15</button><button type="button" class="btn sm pp">▶ تشغيل</button><button type="button" class="btn sm" data-a="f">+15</button></div>
+  <input type="range" class="seek" dir="ltr" min="0" max="1000" value="0" aria-label="التقدم">
+  <div class="tm"><span><span class="cur">0:00</span> / <span class="dur">${T(ep.duration_seconds)}</span></span><label class="vl">🔊<input type="range" class="vol" dir="ltr" min="0" max="1" step="0.05" value="1" aria-label="الصوت"></label></div></div>`;
+
+function bindPlayer(el, ep) {
+  const a = $('audio', el), pp = $('.pp', el), seek = $('.seek', el), key = 'our_pos_' + ep.id;
+  let ready = false, lastSave = 0, busy = false;
+  const dur = () => (isFinite(a.duration) && a.duration > 0) ? a.duration : (ep.duration_seconds || 0);
+  const saved = () => { try { return +localStorage.getItem(key) || 0; } catch (e) { return 0; } };
+  const store = t => { try { localStorage.setItem(key, String(t)); } catch (e) {} };
+  const ui = () => { const d = dur(), t = ready ? a.currentTime : saved();
+    $('.cur', el).textContent = T(t); $('.dur', el).textContent = T(d); seek.value = d ? Math.min(1000, t / d * 1000) : 0; };
+  async function load() {
+    ready = false;
+    const {data, error} = await sb.storage.from('podcast-audio').createSignedUrl(ep.audio_path, 1800);
+    if (error || !data) throw new Error('sign');
+    await new Promise((res, rej) => {
+      a.addEventListener('loadedmetadata', res, {once: true});
+      a.addEventListener('error', () => rej(new Error('load')), {once: true});
+      a.src = data.signedUrl; a.load();
+    });
+    ready = true;
+  }
+  async function play() {
+    try {
+      if (!ready) { const s = saved(); await load(); const d = dur(); if (s > 0 && (!d || s < d - 5)) a.currentTime = s; }
+      if (playing && playing !== a) playing.pause();
+      playing = a; await a.play();
+    } catch (e) { pp.textContent = '⚠ تعذّر التشغيل'; }
+  }
+  const jump = d => { const t = Math.max(0, (ready ? a.currentTime : saved()) + d);
+    if (ready) a.currentTime = Math.min(t, dur() || t); else { store(t); ui(); } };
+  pp.onclick = () => a.paused ? play() : a.pause();
+  $('[data-a=b]', el).onclick = () => jump(-15);
+  $('[data-a=f]', el).onclick = () => jump(15);
+  $('.vol', el).oninput = e => { a.volume = e.target.value; };
+  seek.oninput = () => { const d = dur(); if (!d) return; const t = seek.value / 1000 * d; if (ready) a.currentTime = t; else { store(t); ui(); } };
+  a.onplay = () => { pp.textContent = '⏸ إيقاف'; };
+  a.onpause = () => { pp.textContent = '▶ تشغيل'; if (ready) store(a.currentTime); };
+  a.ontimeupdate = () => { ui(); if (Date.now() - lastSave > 3000) { store(a.currentTime); lastSave = Date.now(); } };
+  a.onended = () => { try { localStorage.removeItem(key); } catch (e) {} };
+  a.addEventListener('error', async () => {   // انتهاء صلاحية الرابط: نجدّده ونكمل من نفس الموضع
+    if (!ready || busy) return; busy = true;
+    const t = a.currentTime;
+    try { await load(); a.currentTime = t; await a.play(); } catch (e) { pp.textContent = '⚠ تعذّر التشغيل'; }
+    busy = false;
+  });
+  ui();
+}
+
+async function podcast(v) {
+  v.innerHTML = `<h1>OUR PODCAST<small>Every friendship has a story.</small></h1>
+    <a class="btn" id="ne" style="display:inline-block;text-decoration:none" href="#/podcast-new">Create New Episode</a>
+    <div class="flt"><select id="fs"><option value="">كل المواسم</option></select><select id="fc"><option value="">كل التصنيفات</option></select></div>
+    <div id="eps"><p class="msg">…</p></div>`;
+  $('#ne').onclick = () => { editEp = null; };
+  const [se, ca, ppl, res] = await Promise.all([
+    sb.from('podcast_seasons').select('*').order('season_number'), sb.from('podcast_categories').select('*').order('sort_order'), people(),
+    sb.from('podcast_episodes').select('*,podcast_participants(member_id),podcast_comments(id,body,created_at,author_id),reactions(id,member_id,emoji)')
+      .order('recorded_on', {ascending: false}).order('created_at', {ascending: false})
+  ]);
+  const seasons = Object.fromEntries((se.data || []).map(s => [s.id, s.title]));
+  const cats = Object.fromEntries((ca.data || []).map(c => [c.id, c.name_ar]));
+  const names = Object.fromEntries(ppl.map(p => [p.id, p.display_name]));
+  $('#fs').insertAdjacentHTML('beforeend', (se.data || []).map(s => `<option value="${s.id}">${esc(s.title)}</option>`).join(''));
+  $('#fc').insertAdjacentHTML('beforeend', (ca.data || []).map(c => `<option value="${c.id}">${esc(c.name_ar)}</option>`).join(''));
+  const box = $('#eps');
+  if (res.error) { box.innerHTML = '<p class="msg">تعذّر تحميل الحلقات.</p>'; return; }
+  const all = res.data, byId = Object.fromEntries(all.map(e => [e.id, e]));
+  const covers = await urls(all.filter(e => e.cover_path).map(e => e.cover_path), 'podcast-covers');
+  const EM = {heart: '❤️', laugh: '😂', fire: '🔥'};
+  function draw() {
+    const fs = $('#fs').value, fc = $('#fc').value;
+    const rows = all.filter(e => (!fs || e.season_id === fs) && (!fc || e.category_id === fc));
+    if (!rows.length) { box.innerHTML = '<p class="msg">لا توجد حلقات بعد. سجّلي أول حلقة 🎙️</p>'; return; }
+    box.innerHTML = rows.map(e => {
+      const mine = e.creator_id === me.id, draft = e.status === 'draft', n = String(e.episode_number).padStart(2, '0');
+      const who = e.podcast_participants.map(p => names[p.member_id]).filter(Boolean).map(esc).join('، ');
+      const cms = [...e.podcast_comments].sort((a, b) => a.created_at.localeCompare(b.created_at))
+        .map(c => `<p><b>${esc(names[c.author_id] || 'عضوة')}:</b> ${esc(c.body)}</p>`).join('');
+      const rx = Object.keys(EM).map(k => { const l = e.reactions.filter(r => r.emoji === k);
+        return `<button class="rx ${l.some(r => r.member_id === me.id) ? 'on' : ''}" data-e="${k}">${EM[k]} ${l.length || ''}</button>`; }).join('');
+      return `<article class="card ep" data-id="${e.id}">
+        ${covers[e.cover_path] ? `<img class="ecv" src="${esc(covers[e.cover_path])}" alt="">` : `<div class="ecv ph">EP ${n}</div>`}
+        <div class="meta">${esc(seasons[e.season_id] || '')} · EP ${n}${draft ? ' · مسودة' : ''}</div>
+        <h2>${esc(e.title)}</h2>
+        <div class="meta">${esc(cats[e.category_id] || '')} · ${fmt(e.recorded_on)}${e.duration_seconds ? ' · ' + T(e.duration_seconds) : ''}${who ? ' · ' + who : ''}</div>
+        ${e.description ? `<p>${esc(e.description)}</p>` : ''}
+        ${e.audio_path ? playerHTML(e) : '<p class="msg">لا يوجد صوت بعد.</p>'}
+        ${e.summary || e.transcript ? `<details><summary>الملخص والتفريغ</summary>${e.summary ? `<p class="body">${esc(e.summary)}</p>` : ''}${e.transcript ? `<h3>التفريغ</h3><p class="body">${esc(e.transcript)}</p>` : ''}</details>` : ''}
+        <div class="rxs">${rx}</div><div class="cm">${cms}</div>
+        <form class="cf"><input placeholder="اكتبي تعليقًا" maxlength="2000" required><button class="btn sm">إرسال</button></form>
+        <div class="acts">${mine ? '<button class="lnk ed">تعديل</button>' : ''}${mine && draft && e.audio_path ? '<button class="lnk pb">نشر</button>' : ''}${mine || me.role === 'owner' ? '<button class="lnk del">حذف</button>' : ''}</div></article>`;
+    }).join('');
+    box.querySelectorAll('.pl').forEach(el => bindPlayer(el, byId[el.closest('article').dataset.id]));
+  }
+  $('#fs').onchange = draw; $('#fc').onchange = draw;
+  box.onsubmit = async e => {
+    e.preventDefault();
+    const id = e.target.closest('article').dataset.id;
+    const {error} = await sb.from('podcast_comments').insert({episode_id: id, body: $('input', e.target).value.trim()});
+    if (error) { alert('تعذّر إرسال التعليق'); return; }
+    podcast(v);
+  };
+  box.onclick = async e => {
+    const t = e.target, art = t.closest('article'); if (!art) return;
+    const ep = byId[art.dataset.id];
+    if (t.classList.contains('rx')) {
+      const ex = ep.reactions.find(r => r.member_id === me.id && r.emoji === t.dataset.e);
+      const {error} = ex ? await sb.from('reactions').delete().eq('id', ex.id) : await sb.from('reactions').insert({episode_id: ep.id, emoji: t.dataset.e});
+      if (!error) podcast(v);
+    } else if (t.classList.contains('ed')) { editEp = ep; location.hash = '#/podcast-new'; }
+    else if (t.classList.contains('pb')) {
+      const {error} = await sb.from('podcast_episodes').update({status: 'published'}).eq('id', ep.id);
+      error ? alert('تعذّر النشر') : podcast(v);
+    } else if (t.classList.contains('del')) {
+      if (!confirm('حذف هذه الحلقة وملفاتها نهائيًا؟')) return;
+      const {error} = await sb.from('podcast_episodes').delete().eq('id', ep.id);
+      if (error) { alert('تعذّر الحذف'); return; }
+      if (ep.audio_path) await sb.storage.from('podcast-audio').remove([ep.audio_path]);
+      if (ep.cover_path) await sb.storage.from('podcast-covers').remove([ep.cover_path]);
+      podcast(v);
+    }
+  };
+  draw();
+}
+
+const durOf = f => new Promise(res => {
+  const a = new Audio(), u = URL.createObjectURL(f);
+  const done = d => { URL.revokeObjectURL(u); res(isFinite(d) && d > 0 ? Math.round(d) : null); };
+  a.onloadedmetadata = () => done(a.duration); a.onerror = () => done(null); setTimeout(() => done(null), 4000); a.src = u;
+});
+
+async function podcastNew(v) {
+  const ep = editEp;
+  const [se, ca, ppl] = await Promise.all([sb.from('podcast_seasons').select('*').order('season_number'),
+    sb.from('podcast_categories').select('*').order('sort_order'), people()]);
+  const opt = (arr, f, sel) => (arr || []).map(x => `<option value="${x.id}" ${x.id === sel ? 'selected' : ''}>${esc(f(x))}</option>`).join('');
+  const picked = new Set(ep ? ep.podcast_participants.map(p => p.member_id) : [me.id]);
+  const today = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  v.innerHTML = `<h1>${ep ? 'تعديل الحلقة' : 'حلقة جديدة'}<small>Create New Episode</small></h1>
+    <form id="pf" class="card">
+      <input name="title" placeholder="عنوان الحلقة" maxlength="150" required value="${esc(ep?.title)}">
+      <label class="lbl">الموسم<select name="season" required><option value="">اختاري…</option>${opt(se.data, s => s.title, ep?.season_id)}</select></label>
+      <label class="lbl">رقم الحلقة<input type="number" name="num" min="1" required value="${ep ? ep.episode_number : ''}"></label>
+      <label class="lbl">التصنيف<select name="cat"><option value="">بدون</option>${opt(ca.data, c => c.name_ar, ep?.category_id)}</select></label>
+      <textarea name="desc" rows="2" placeholder="وصف مختصر" maxlength="2000">${esc(ep?.description)}</textarea>
+      <div class="lbl">المشاركات</div>
+      <div>${ppl.map(p => `<label class="chk"><input type="checkbox" name="pt" value="${p.id}" ${picked.has(p.id) ? 'checked' : ''}>${esc(p.display_name)}</label>`).join('')}</div>
+      <label class="lbl">تاريخ التسجيل<input type="date" name="rdate" required value="${ep ? ep.recorded_on : today}"></label>
+      <h3>الصوت</h3>
+      <label class="lbl">رفع ملف صوتي من الجهاز<input type="file" name="audio" accept="audio/*"></label>
+      ${ep?.audio_path ? '<p class="msg">للحلقة صوت محفوظ؛ اختيار ملف أو تسجيل جديد سيستبدله.</p>' : ''}
+      <div id="rc"><p class="lbl">أو سجّلي مباشرة من الموقع</p>
+        <button type="button" class="btn sm" id="rs">● بدء التسجيل</button>
+        <button type="button" class="btn sm" id="rp" hidden>■ إيقاف</button>
+        <button type="button" class="btn sm" id="rr" hidden>↺ إعادة التسجيل</button>
+        <span id="rt" class="msg"></span><audio id="rv" controls hidden style="width:100%;margin-top:.5rem"></audio></div>
+      <label class="lbl">صورة الغلاف<input type="file" name="cover" accept="image/jpeg,image/png,image/webp"></label>
+      <textarea name="sum" rows="3" placeholder="ملخص الحلقة" maxlength="5000">${esc(ep?.summary)}</textarea>
+      <textarea name="tr" rows="4" placeholder="تفريغ نصي (اختياري)" maxlength="200000">${esc(ep?.transcript)}</textarea>
+      <button type="button" class="btn" id="sd">حفظ كمسودة</button> <button type="button" class="btn" id="sp">نشر الحلقة</button>
+      <p class="msg" id="pm"></p></form>`;
+  const f = $('#pf'), pm = $('#pm');
+  let blob = null, mr = null, chunks = [], t0 = 0, tick = null, recSecs = 0, mime = '';
+  if (!(window.MediaRecorder && navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
+    $('#rc').innerHTML = '<p class="msg">متصفحك لا يدعم التسجيل المباشر؛ ارفعي ملفًا صوتيًا بدلًا منه.</p>';
+  } else {
+    const rs = $('#rs'), rp = $('#rp'), rr = $('#rr'), rv = $('#rv'), rt = $('#rt');
+    rs.onclick = async () => {
+      try {
+        const st = await navigator.mediaDevices.getUserMedia({audio: true});
+        mime = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'].find(t => MediaRecorder.isTypeSupported(t)) || '';
+        mr = mime ? new MediaRecorder(st, {mimeType: mime}) : new MediaRecorder(st); chunks = [];
+        mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+        mr.onstop = () => {
+          st.getTracks().forEach(x => x.stop()); clearInterval(tick);
+          blob = new Blob(chunks, {type: (mr.mimeType || mime || 'audio/webm').split(';')[0]});
+          recSecs = Math.round((Date.now() - t0) / 1000);
+          rv.src = URL.createObjectURL(blob); rv.hidden = false; rp.hidden = true; rr.hidden = false;
+        };
+        mr.start(); t0 = Date.now(); rs.hidden = true; rp.hidden = false; rr.hidden = true; rv.hidden = true;
+        tick = setInterval(() => { rt.textContent = T((Date.now() - t0) / 1000); }, 500);
+      } catch (e) { rt.textContent = 'لم يُسمح باستخدام الميكروفون.'; }
+    };
+    rp.onclick = () => mr && mr.state !== 'inactive' && mr.stop();
+    rr.onclick = () => { blob = null; rv.hidden = true; rr.hidden = true; rs.hidden = false; rt.textContent = ''; };
+  }
+  f.elements.season.onchange = async () => {
+    if (ep || !f.elements.season.value) return;
+    const {data} = await sb.from('podcast_episodes').select('episode_number').eq('season_id', f.elements.season.value)
+      .order('episode_number', {ascending: false}).limit(1);
+    f.elements.num.value = (data && data[0] ? data[0].episode_number : 0) + 1;
+  };
+  async function save(status) {
+    if (!f.reportValidity()) return;
+    const file = f.elements.audio.files[0] || null, up = file || blob, cover = f.elements.cover.files[0] || null;
+    if (status === 'published' && !up && !ep?.audio_path) { pm.textContent = 'أضيفي ملفًا صوتيًا أو سجّلي قبل النشر.'; return; }
+    if (up && up.size > 50 * 1048576) { pm.textContent = 'الملف الصوتي أكبر من 50MB.'; return; }
+    if (cover && (!/^image\/(jpeg|png|webp)$/.test(cover.type) || cover.size > 5 * 1048576)) { pm.textContent = 'الغلاف: JPG أو PNG أو WebP حتى 5MB.'; return; }
+    $('#sd').disabled = $('#sp').disabled = true; pm.textContent = 'جارٍ الحفظ…';
+    const made = []; let saved = false;
+    try {
+      let audio_path = ep?.audio_path || null, cover_path = ep?.cover_path || null, duration = ep?.duration_seconds ?? null;
+      if (up) {
+        const type = (up.type || '').split(';')[0];
+        if (!EXT[type]) throw new Error('نوع الصوت غير مدعوم');
+        const p = `${me.id}/${crypto.randomUUID()}.${EXT[type]}`;
+        const r = await sb.storage.from('podcast-audio').upload(p, up, {contentType: type});
+        if (r.error) throw r.error;
+        made.push(['podcast-audio', p]); audio_path = p; duration = file ? await durOf(file) : recSecs;
+      }
+      if (cover) {
+        const p = `${me.id}/${crypto.randomUUID()}.${cover.type.split('/')[1]}`;
+        const r = await sb.storage.from('podcast-covers').upload(p, cover, {contentType: cover.type});
+        if (r.error) throw r.error;
+        made.push(['podcast-covers', p]); cover_path = p;
+      }
+      const row = {title: f.elements.title.value.trim(), episode_number: +f.elements.num.value, season_id: f.elements.season.value,
+        category_id: f.elements.cat.value || null, description: f.elements.desc.value.trim() || null, summary: f.elements.sum.value.trim() || null,
+        transcript: f.elements.tr.value.trim() || null, recorded_on: f.elements.rdate.value, duration_seconds: duration, audio_path, cover_path, status};
+      const {data, error} = await (ep ? sb.from('podcast_episodes').update(row).eq('id', ep.id)
+        : sb.from('podcast_episodes').insert(row)).select('id').single();
+      if (error) throw error;
+      saved = true;
+      await sb.from('podcast_participants').delete().eq('episode_id', data.id);
+      const ids = [...f.querySelectorAll('[name=pt]:checked')].map(x => x.value);
+      if (ids.length) { const r = await sb.from('podcast_participants').insert(ids.map(id => ({episode_id: data.id, member_id: id}))); if (r.error) throw r.error; }
+      if (ep && up && ep.audio_path) await sb.storage.from('podcast-audio').remove([ep.audio_path]);
+      if (ep && cover && ep.cover_path) await sb.storage.from('podcast-covers').remove([ep.cover_path]);
+      editEp = null; location.hash = '#/podcast';
+    } catch (err) {
+      if (!saved) for (const [b, p] of made) await sb.storage.from(b).remove([p]);
+      pm.textContent = err.code === '23505' ? 'رقم الحلقة مستخدم في هذا الموسم.' : 'تعذّر الحفظ: ' + (err.message || 'خطأ غير معروف');
+    }
+    $('#sd').disabled = $('#sp').disabled = false;
+  }
+  $('#sd').onclick = () => save('draft');
+  $('#sp').onclick = () => save('published');
+}
+
+/* ---------- OUR MUSEUM: Simple photo, video and audio gallery ---------- */
+async function museum(v) {
+  const ppl = await people();
+  const roomId = location.hash.startsWith('#/museum-') ? location.hash.slice(9) : me.id;
+  const person = ppl.find(p => p.id === roomId) || me;
+  const canEdit = person.id === me.id || me.role === 'owner';
+  v.innerHTML = `<h1>OUR MUSEUM<small>A SPACE FOR OUR MEMORIES</small></h1>
+    <p class="body">جدار صغير نعلّق عليه صورنا، ونحتفظ فيه بفيديوهاتنا وأصواتنا.</p>
+    <button class="btn museum-friends-btn" id="museum-visit-friends" type="button">زيارة غرف الصديقات</button>
+    <section class="card" id="museum-friends" style="scroll-margin-top:1rem"><h2>غرف الصديقات</h2><p class="meta">اختاري غرفة لزيارة ذكرياتها</p><div class="museum-friend-grid">${ppl.map(p=>`<a class="museum-friend" href="#/museum-${p.id}">${avatarHTML(p.avatar_path,"who-avatar")}<b>${esc(p.display_name)}</b><small>${p.id===me.id?'غرفتي':'زيارة الغرفة ←'}</small></a>`).join('')}</div></section>
+    <section class="card"><h2>${esc(person.display_name)} · جدار الذكريات</h2>
+      ${canEdit?`<form id="museum-upload" class="card" style="margin:1rem 0;background:var(--paper)">
+        <h3>＋ أضيفي ذكرى جديدة</h3>
+        <label class="lbl">عنوان الذكرى<input name="title" maxlength="120" required placeholder="مثال: يومنا الجميل"></label>
+        <label class="lbl">نوع الملف<select name="kind"><option value="image">صورة</option><option value="video">فيديو</option><option value="audio">مقطع صوتي</option></select></label>
+        <label class="lbl">اختاري الملف<input name="file" type="file" accept="image/*,video/*,audio/*" required></label>
+        <label class="lbl">وصف الذكرى (اختياري)<textarea name="description" rows="2" maxlength="2500" placeholder="اكتبي شيئًا عن هذه الذكرى..."></textarea></label>
+        <button class="btn" type="submit">إضافة إلى المتحف</button><p class="msg" id="museum-upload-msg" role="status"></p>
+      </form>`:''}
+      <div id="museum-gallery" class="museum-wall"><p class="msg">جارٍ تحميل المقتنيات…</p></div>
+    </section>`;
+  $('#museum-visit-friends')?.addEventListener('click',()=>$('#museum-friends')?.scrollIntoView({behavior:'smooth',block:'start'}));
+  const gallery = $('#museum-gallery');
+  const {data:items,error} = await sb.from('museum_items').select('*').eq('member_id',person.id).order('created_at',{ascending:false});
+  if(error){gallery.innerHTML=`<p class="msg">تعذّر تحميل المقتنيات: ${esc(error.message)}</p>`;return;}
+  const rows = items || [];
+  const paths = rows.filter(x=>x.storage_path).map(x=>x.storage_path);
+  const signed = paths.length ? await sb.storage.from('museum-media').createSignedUrls(paths,3600) : {data:[]};
+  const urls = Object.fromEntries((signed.data||[]).filter(x=>x.signedUrl).map(x=>[x.path,x.signedUrl]));
+  const render = () => {
+    gallery.innerHTML = rows.length ? rows.map(x=>{
+      const url=urls[x.storage_path];
+      let media='';
+      let frameClass='museum-frame';
+      if(url && x.media_type==='image') media=`<img src="${esc(url)}" alt="${esc(x.title)}" loading="lazy">`;
+      else if(url && x.media_type==='video') media=`<video src="${esc(url)}" controls playsinline preload="metadata"></video>`;
+      else if(url && x.media_type==='audio'){frameClass='museum-audio';media=`<div style="font-size:1.8rem;text-align:center;color:var(--rose)">♫</div><audio src="${esc(url)}" controls preload="metadata"></audio>`;}
+      else media='<p class="msg">تعذّر عرض الملف. حدّثي الصفحة وحاولي مجددًا.</p>';
+      return `<article class="${frameClass}" style="overflow:hidden"><div>${media}</div><h3>${esc(x.title)}</h3>${x.description?`<p class="body">${esc(x.description)}</p>`:''}<p class="meta">${new Date(x.created_at).toLocaleDateString(LOC)}</p>${canEdit?`<button class="lnk museum-delete" type="button" data-id="${esc(x.id)}">حذف المقتنى</button>`:''}</article>`;
+    }).join('') : '<p class="msg">لا توجد مقتنيات هنا بعد. أضيفي أول ذكرى 🤎</p>';
+  };
+  render();
+  const form=$('#museum-upload');
+  if(form) form.onsubmit=async e=>{
+    e.preventDefault();
+    const button=form.querySelector('button[type="submit"]'),msg=$('#museum-upload-msg');
+    const file=form.elements.file.files[0],kind=form.elements.kind.value;
+    if(!file)return;
+    if(file.size>40*1024*1024){msg.textContent='حجم الملف أكبر من الحد المسموح (40MB).';return;}
+    if(kind==='image'&&!file.type.startsWith('image/')){msg.textContent='اختاري صورة من فضلك.';return;}
+    if(kind==='video'&&!file.type.startsWith('video/')){msg.textContent='اختاري فيديو من فضلك.';return;}
+    if(kind==='audio'&&!file.type.startsWith('audio/')){msg.textContent='اختاري ملفًا صوتيًا من فضلك.';return;}
+    button.disabled=true;msg.textContent='جارٍ رفع الملف…';
+    let path=null;
+    try{
+      const ext=(file.name.split('.').pop()||'bin').toLowerCase().replace(/[^a-z0-9]/g,'');
+      path=`${me.id}/${crypto.randomUUID()}.${ext}`;
+      const up=await sb.storage.from('museum-media').upload(path,file,{contentType:file.type||'application/octet-stream'});
+      if(up.error)throw up.error;
+      const ins=await sb.from('museum_items').insert({member_id:person.id,title:form.elements.title.value.trim(),description:form.elements.description.value.trim()||null,storage_path:path,media_type:kind}).select('*').single();
+      if(ins.error)throw ins.error;
+      msg.textContent='تمت الإضافة بنجاح ✓';
+      await museum(v);
+    }catch(err){
+      if(path)await sb.storage.from('museum-media').remove([path]);
+      msg.textContent='تعذّر رفع الذكرى: '+(err.message||'خطأ غير معروف');
+      button.disabled=false;
+    }
+  };
+  gallery.onclick=async e=>{
+    const b=e.target.closest('.museum-delete');if(!b)return;
+    const item=rows.find(x=>x.id===b.dataset.id);if(!item||!confirm('هل تريدين حذف هذا المقتنى؟'))return;
+    b.disabled=true;
+    const del=await sb.from('museum_items').delete().eq('id',item.id);
+    if(del.error){alert('تعذّر الحذف: '+del.error.message);b.disabled=false;return;}
+    if(item.storage_path)await sb.storage.from('museum-media').remove([item.storage_path]);
+    await museum(v);
+  };
+}
+
+/* ---------- MEMORY MACHINE: ذكريات حقيقية عشوائية ---------- */
+async function machine(v){
+  v.innerHTML=`<h1>MEMORY MACHINE<small>A little trip back in time</small></h1><p>تختار الآلة ذكرى حقيقية من مجلة الذكريات أو ألبوم الصور أو حلقات البودكاست المنشورة.</p><section class="card" style="text-align:center;padding:2rem"><div style="font-size:3rem">✧</div><button class="btn" id="surprise">فاجئيني بذكرى</button><p class="msg" id="machine-msg"></p></section><div id="memory-result"></div>`;
+  $('#surprise').onclick=async()=>{const b=$('#surprise'),msg=$('#machine-msg'),out=$('#memory-result');b.disabled=true;msg.textContent='نبحث في أرشيفنا…';out.innerHTML='';try{const [m,p,e]=await Promise.all([sb.from('memories').select('id,title,body,memory_date,author_id,profiles(display_name)').order('memory_date',{ascending:false}).limit(100),sb.from('photos').select('id,storage_path,media_type,taken_on,memory_id,memories(id,title,memory_date,author_id,profiles(display_name))').order('created_at',{ascending:false}).limit(100),sb.from('podcast_episodes').select('id,title,description,recorded_on,episode_number,cover_path').eq('status','published').order('published_at',{ascending:false}).limit(60)]);if(m.error||p.error||e.error)throw new Error('تعذّر قراءة بعض أقسام الأرشيف.');const items=[];(m.data||[]).forEach(x=>items.push({kind:'memory',date:x.memory_date,title:x.title,body:x.body,author:x.profiles?.display_name,href:'#/memories'}));(p.data||[]).forEach(x=>items.push({kind:'photo',date:x.taken_on||x.memories?.memory_date,title:x.memories?.title||'صورة من ألبومنا',author:x.memories?.profiles?.display_name,path:x.storage_path,media:x.media_type,href:'#/memories'}));(e.data||[]).forEach(x=>items.push({kind:'podcast',date:x.recorded_on,title:x.title,body:x.description,href:'#/podcast'}));if(!items.length){msg.textContent='لم نضف ذكريات بعد؛ عودي لاحقًا.';return;}const x=items[Math.floor(Math.random()*items.length)];let media='';if(x.path){const {data}=await sb.storage.from('photos').createSignedUrl(x.path,1800);if(data?.signedUrl)media=x.media==='video'?`<video class="ecv" src="${esc(data.signedUrl)}" controls playsinline></video>`:`<img class="ecv" src="${esc(data.signedUrl)}" alt="">`;}out.innerHTML=`<article class="card"><div class="meta">${x.date?fmt(x.date):'من أرشيفنا'} · ${esc(x.author||'OUR 2027')}</div><h2>${esc(x.title)}</h2>${media}${x.body?`<p class="body">${esc(x.body)}</p>`:''}<a href="${x.href}">افتحي القسم الأصلي ←</a></article>`;msg.textContent='وجدنا لك ذكرى ✨';}catch(err){msg.textContent='تعذّر اختيار الذكرى: '+err.message;}finally{b.disabled=false;}};
+}
+
+/* ---------- OUR YEARBOOK: إنشاء إصدارات PDF ---------- */
+async function yearbook(v){
+  const owner=me.role==='owner';
+  const today=new Date().toISOString().slice(0,10);
+  v.innerHTML=`<h1>OUR BOOK<small>A collection of our words and memories.</small></h1><section class="card"><h2>كتاب حكايتنا</h2><p>يجمع هذا الكتاب الذكريات المكتوبة، ورسائل المجموعة، ورسائل المستقبل الجماعية بعد موعد فتحها. لا يحتوي على صور أو ملفات شخصية أو رسائل خاصة.</p><label class="lbl">من تاريخ<input type="date" id="yb-from" value="2027-01-01"></label><label class="lbl">إلى تاريخ<input type="date" id="yb-to" value="${today<'2027-01-01'?'2027-01-01':today}"></label><button class="btn" id="yb-preview">عرض صفحات كتابنا</button><p class="msg" id="yb-msg"></p></section><div id="yb-preview-box"></div>${owner?'<h2>الإصدارات المحفوظة</h2><div id="yb-history"><p class="msg">جارٍ تحميل الإصدارات…</p></div>':''}`;
+  if(owner){
+    const hist=$('#yb-history');const {data:ed,error:ee}=await sb.from('yearbook_editions').select('*').order('created_at',{ascending:false});
+    if(ee)hist.innerHTML='<p class="msg">تعذّر تحميل سجل الإصدارات.</p>';else hist.innerHTML=(ed||[]).map(x=>`<article class="card"><b>OUR BOOK</b><p>${new Date(x.created_at).toLocaleString(LOC)} · ${x.item_count} نصًا</p><button class="btn sm yb-download" data-path="${esc(x.storage_path)}">فتح النسخة المحفوظة</button></article>`).join('')||'<p class="msg">لا توجد إصدارات محفوظة بعد.</p>';
+    hist.onclick=async e=>{const b=e.target.closest('.yb-download');if(!b)return;const {data,error}=await sb.storage.from('yearbooks').createSignedUrl(b.dataset.path,300);if(error||!data?.signedUrl){alert('تعذّر فتح النسخة.');return;}window.open(data.signedUrl,'_blank','noopener');};
+  }
+  $('#yb-preview').onclick=async()=>{
+    const b=$('#yb-preview'),msg=$('#yb-msg'),box=$('#yb-preview-box');b.disabled=true;msg.textContent='نجمع صفحات كتابنا…';box.innerHTML='';
+    try{
+      const from=$('#yb-from').value,to=$('#yb-to').value;if(!from||!to||from>to)throw new Error('تحققي من نطاق التاريخ.');
+      const [m,chat,letters]=await Promise.all([
+        sb.from('memories').select('id,title,body,memory_date,author_id,profiles(display_name)').gte('memory_date',from).lte('memory_date',to).order('memory_date'),
+        sb.from('messages').select('id,sender_id,body,created_at').is('recipient_id',null).gte('created_at',from+'T00:00:00').lte('created_at',to+'T23:59:59').not('body','is',null).order('created_at'),
+        sb.from('future_letters').select('id,author_id,unlock_at,audience').eq('audience','group').lte('unlock_at',new Date(to+'T23:59:59').toISOString()).gte('unlock_at',from+'T00:00:00').order('unlock_at')
+      ]);
+      if(m.error||chat.error||letters.error)throw new Error('تعذّر تحميل بعض النصوص. تأكدي من صلاحيات قراءة الذكريات والرسائل ورسائل المستقبل.');
+      const senderIds=[...new Set((chat.data||[]).map(x=>x.sender_id))];
+      let senderNames={};
+      if(senderIds.length){const prof=await sb.rpc('our27_list_approved_profiles');if(prof.error)throw new Error('تعذّر جلب أسماء كاتبات الرسائل.');senderNames=Object.fromEntries((prof.data||[]).map(x=>[x.id,x.display_name]));}
+      const opened=[];
+      for(const letter of letters.data||[]){const result=await sb.rpc('open_future_letter',{p_id:letter.id});if(!result.error&&result.data?.length){opened.push({id:letter.id,author:letter.author_id,title:result.data[0].r_title,body:result.data[0].r_body,unlock_at:letter.unlock_at});}}
+      const total=(m.data||[]).length+(chat.data||[]).length+opened.length;
+      let pages=`<section class="yb-cover"><div style="font:800 42px 'Playfair Display';color:#704D4D">OUR 2027</div><h1 style="font:italic 26px 'Cormorant Garamond'">A YEAR WORTH REMEMBERING</h1><p>${from} — ${to}</p><p>رسائلنا، ذكرياتنا، وما كتبناه للمستقبل.</p></section><section class="yb-page"><h2>فهرس الحكاية</h2><p>الذكريات المكتوبة · رسائل المجموعة · رسائل المستقبل المفتوحة</p><p>${total} نصًا محفوظًا في هذا الإصدار.</p></section>`;
+      pages+='<section class="yb-page"><h2>ذكرياتنا المكتوبة</h2>';
+      for(const x of m.data||[])pages+=`<article style="border-bottom:1px solid #D9C4B8;padding:14px 0"><p style="color:#A77F78">${esc(x.profiles?.display_name||'عضوة')} · ${esc(x.memory_date||'')}</p><h3>${esc(x.title)}</h3><p style="white-space:pre-wrap">${esc(x.body)}</p></article>`;
+      if(!(m.data||[]).length)pages+='<p>لا توجد ذكريات مكتوبة في هذه الفترة.</p>';
+      pages+='</section><section class="yb-page"><h2>رسائلنا</h2>';
+      for(const x of chat.data||[])pages+=`<article style="border-bottom:1px solid #D9C4B8;padding:12px 0"><p style="color:#A77F78">${esc(senderNames[x.sender_id]||'عضوة')} · ${new Date(x.created_at).toLocaleString(LOC)}</p><p style="white-space:pre-wrap">${esc(x.body)}</p></article>`;
+      if(!(chat.data||[]).length)pages+='<p>لا توجد رسائل جماعية مكتوبة في هذه الفترة.</p>';
+      pages+='</section><section class="yb-page"><h2>رسائل المستقبل</h2>';
+      for(const x of opened)pages+=`<article style="border-bottom:1px solid #D9C4B8;padding:12px 0"><p style="color:#A77F78">رسالة فُتحت في ${new Date(x.unlock_at).toLocaleDateString(LOC)}</p><h3>${esc(x.title||'رسالة للمستقبل')}</h3><p style="white-space:pre-wrap">${esc(x.body||'')}</p></article>`;
+      if(!opened.length)pages+='<p>لا توجد رسائل جماعية حان موعد فتحها ضمن هذه الفترة.</p>';
+      pages+='</section><section class="yb-page" style="text-align:center;padding-top:90px"><h1>OUR STORY CONTINUES</h1><p>A year worth remembering.</p></section>';
+      box.innerHTML=`<div class="card"><p class="msg">معاينة ${total} نصًا. هذا الكتاب نصّي فقط ولا يضم صورًا أو ملفات شخصية أو محادثات خاصة.</p>${owner?'<button class="btn" id="yb-save">حفظ هذا الإصدار PDF</button><p class="msg" id="yb-save-msg"></p>':''}</div><div id="yb-document" class="yearbook-preview">${pages}</div>`;
+      if(owner)$('#yb-save').onclick=async()=>{const save=$('#yb-save'),sm=$('#yb-save-msg');save.disabled=true;sm.textContent='جارٍ إنشاء ملف PDF…';try{if(!window.html2pdf)throw new Error('تعذّر تحميل أداة إنشاء PDF. حدّثي الصفحة وحاولي مجددًا.');const pdf=await html2pdf().set({margin:8,filename:'OUR_2027_Book.pdf',image:{type:'jpeg',quality:.92},html2canvas:{scale:1.35,backgroundColor:'#ffffff',logging:false},jsPDF:{unit:'mm',format:'a4',orientation:'portrait'}}).from($('#yb-document')).toPdf().output('blob');const path=`${me.id}/${crypto.randomUUID()}.pdf`;const up=await sb.storage.from('yearbooks').upload(path,pdf,{contentType:'application/pdf'});if(up.error)throw up.error;const ins=await sb.from('yearbook_editions').insert({storage_path:path,item_count:total,date_from:from,date_to:to}).select('id').single();if(ins.error){await sb.storage.from('yearbooks').remove([path]);throw ins.error;}sm.textContent='تم حفظ كتابنا بنجاح ✓';yearbook(v);}catch(err){sm.textContent='تعذّر حفظ الكتاب: '+(err.message||'خطأ غير معروف');save.disabled=false;}};
+      msg.textContent='اكتملت معاينة كتابنا.';
+    }catch(err){msg.textContent='تعذّر إعداد الكتاب: '+(err.message||'خطأ غير معروف');}
+    finally{b.disabled=false;}
+  };
+}
+
+})();
+</script>
+</body>
+</html>
